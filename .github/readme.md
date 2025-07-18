@@ -1,79 +1,135 @@
-# 🚀 AngularProjetoInicialCss
+# 🚀 AngularLessCss
 
-Este projeto é uma aplicação Angular criada com foco em estudos de **componentização, estilização com CSS** e **boas práticas com Angular CLI**.
+Projeto inicial com Angular 15 focado em componentização, estruturação de estilos (CSS) e produtividade com Angular CLI.
 
-> 🛠️ **Versão Angular CLI**: 15.2.0
-> 📁 Estrutura inicial com foco em produtividade e expansão modular.
+Inclui práticas essenciais para desenvolvimento de aplicações modernas com Angular, ideal para estudos, prototipação ou criação de templates base.
 
 ---
 
-## 🔧 Servidor de Desenvolvimento
+## 📑 Índice
 
-Execute o comando abaixo para iniciar o servidor de desenvolvimento:
+1. [Visão Geral](#visão-geral)
+2. [Instalação](#instalação)
+3. [Como Usar](#como-usar)
+4. [Configuração](#configuração)
+5. [Contribuições](#contribuições)
+6. [Licença](#licença)
+7. [Contato](#contato)
+
+---
+
+## 📌 Visão Geral
+
+Este projeto foi criado com o objetivo de fornecer uma **base sólida para projetos Angular**, aplicando boas práticas de organização, estilização e uso do Angular CLI.
+
+### Recursos principais:
+
+* Angular 15 com suporte a SCSS/CSS
+* Estrutura modular pronta para escalar
+* Scripts automatizados via Angular CLI
+* Pronto para testes unitários e E2E
+
+---
+
+## 💻 Instalação
+
+Pré-requisitos:
+
+* Node.js LTS (v16+)
+* Angular CLI (`npm install -g @angular/cli`)
+
+Clonando o repositório:
+
+```bash
+git clone https://github.com/seu-usuario/AngularProjetoInicialCss.git
+cd AngularProjetoInicialCss
+npm install
+```
+
+---
+
+## 🧪 Como Usar
+
+### Executar em modo desenvolvimento:
 
 ```bash
 ng serve
 ```
 
-Acesse a aplicação em [http://localhost:4200](http://localhost:4200).
-O recarregamento automático ocorrerá ao salvar os arquivos de origem.
+Acesse [http://localhost:4200](http://localhost:4200) no navegador.
 
----
-
-## 🧱 Geração de Código (Scaffolding)
-
-Utilize os comandos da Angular CLI para gerar componentes e outros artefatos:
+### Gerar novo componente:
 
 ```bash
-ng generate component nome-componente
-ng generate directive|pipe|service|class|guard|interface|enum|module
+ng generate component nome-do-componente
 ```
 
----
-
-## 🏗️ Compilando a Aplicação
-
-Execute o build da aplicação para gerar os artefatos de produção:
+### Compilar para produção:
 
 ```bash
 ng build
 ```
 
-Os arquivos gerados serão armazenados no diretório `dist/`.
-
----
-
-## ✅ Testes Automatizados
-
-### 🔹 Testes de Unidade
-
-Execute com:
+### Executar testes unitários:
 
 ```bash
 ng test
 ```
 
-Utiliza o [Karma](https://karma-runner.github.io) como test runner.
-
-### 🔸 Testes de Ponta a Ponta (E2E)
-
-Execute com:
+### Executar testes de ponta a ponta (E2E):
 
 ```bash
 ng e2e
 ```
 
-> É necessário configurar previamente um pacote de testes E2E, como o [Cypress](https://www.cypress.io/) ou [Protractor](https://www.protractortest.org/).
+---
+
+## ⚙️ Configuração
+
+Este projeto utiliza a estrutura padrão Angular com suporte à configuração adicional. Você pode personalizar:
+
+* `angular.json` — configurações do build, estilos, scripts etc.
+* `tsconfig.json` — configurações do TypeScript
+* `src/environments/` — variáveis por ambiente (`dev`, `prod`)
 
 ---
 
-## 📚 Recursos e Ajuda
+## 🤝 Contribuições
 
-Para mais comandos e ajuda da Angular CLI, utilize:
+Contribuições são bem-vindas!
+Sinta-se à vontade para abrir uma **Issue**, propor melhorias via **Pull Request**, ou sugerir novos recursos.
 
-```bash
-ng help
-```
+### Para contribuir:
 
-Ou acesse a [Documentação Oficial Angular CLI](https://angular.io/cli).
+1. Fork este repositório
+2. Crie sua branch (`git checkout -b minha-feature`)
+3. Commit suas alterações (`git commit -m 'feat: nova funcionalidade'`)
+4. Push na branch (`git push origin minha-feature`)
+5. Abra um **Pull Request**
 
+---
+
+## 📬 Contato
+
+Entre em contato para **colaborações, dúvidas ou consultorias**:
+
+* ✉️ **Email Pessoal**: [daniloopro@gmail.com](mailto:daniloopro@gmail.com)
+* 🏢 **Email Empresarial (DevsFree)**: [devsfree@devsfree.com.br](mailto:devsfree@devsfree.com.br)
+* 📊 **Consultoria (dopme.io)**: [contato@dopme.io](mailto:contato@dopme.io)
+* 💼 **LinkedIn**: [Danilo O. Pinheiro](https://www.linkedin.com/in/daniloopinheiro)
+* 💻 **Artigos & Blogs**:
+
+  * [Dev.to](https://dev.to/daniloopinheiro)
+  * [Medium](https://medium.com/@daniloopinheiro)
+  * [Shifters.dev](https://shifters.dev/daniloopinheiro)
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a [MIT License](LICENSE).
+
+---
+
+<p align="center"> Feito com ❤️ por <strong>Danilo O. Pinheiro</strong><br/>
+<a href="https://devsfree.com.br" target="_blank">DevsFree</a> • <a href="https://dopme.io" target="_blank">dopme.io</a> </p>
